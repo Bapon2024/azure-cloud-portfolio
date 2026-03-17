@@ -10,7 +10,7 @@ Welcome to my professional Azure Cloud Portfolio. This repository demonstrates r
 
 I am an Azure-focused IT professional with strong hands-on experience in designing and deploying scalable cloud solutions.
 
-✔ Microsoft Certified (AZ-900, AZ-104, AZ-305, AZ-500, AZ-400)
+✔ Microsoft Certified (AZ-900, AZ-104, AZ-305)
 ✔ Background in IT Consulting & Agile
 ✔ Passion for Cloud, Automation & Architecture
 
